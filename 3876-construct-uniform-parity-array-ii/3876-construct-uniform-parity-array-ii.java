@@ -13,7 +13,6 @@ class Solution {
             boolean isSmallerThanSmallestOdd = num < smallestOddNumber;
             if (isEven && isSmallerThanSmallestOdd) {
                 isAllOddPossible = false;
-                break;
             }
         }
 
@@ -23,7 +22,6 @@ class Solution {
             boolean isSmallerThanSmallestOdd = num <= smallestOddNumber;
             if (isOdd && isSmallerThanSmallestOdd) {
                 isAllEvenPossible = false;
-                break;
             }
         }
 
