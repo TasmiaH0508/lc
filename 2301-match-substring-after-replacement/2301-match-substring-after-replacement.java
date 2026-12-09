@@ -13,8 +13,8 @@ class Solution {
         int ptrSub = 0;
         while (ptrS < s.length()) {
             boolean isCurrMatch = s.charAt(ptrS) == sub.charAt(ptrSub);
-            Set<Character> currReplacements = replacements.getOrDefault(sub.charAt(ptrSub), new HashSet<>());
-            boolean hasReplacement = currReplacements.contains(s.charAt(ptrS));
+            Set<Character> currReplacements = replacements.get(sub.charAt(ptrSub));
+            boolean hasReplacement = currReplacements != null && currReplacements.contains(s.charAt(ptrS));
 
             if (hasReplacement || isCurrMatch) {
                 ptrS++;
